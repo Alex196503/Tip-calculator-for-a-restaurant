@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sample Calculator</title>
+    <link rel="icon" type="image/x-icon" href="favicon-32x32.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Space Mono">
+    <link rel="stylesheet" href="mystyle.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+    <main class="main">
+        <img src="logo.svg" alt="Image with the logo">
+        <section class="section1">
+            <div class="fluid">
+            <label for="dollars">Bill </label>
+            <p id="dollar"></p>
+            </div>
+                <input type="number" id="dollars" value="1" placeholder="">
+                <p> Select Tip %</p>
+                <div class="first-box">
+                    <button type="button" data-percent="5">5%</button>
+                    <button type="button" data-percent="10">10%</button>
+                    <button type="button" data-percent="15">15%</button>
+                    <button type="button" data-percent="25">25%</button>
+                    <button type="button" data-percent="50">50%</button>
+                    <input type="number" id="custom" value="" min="0" max="100" placeholder="Custom">
+                </div>
+                <div class="fluid">
+                <label id="labelas" for="people">Number of people</label>
+                <p id="paragraf"></p>
+                </div>
+                <input type="number" id="people" min="0" max="1000" value="1">
+            </section>
+            <section class="section2">
+                <div class="box1">
+                    <section class="sectionalde">
+               <h3>Tip Amount</h3>
+               <p>/ person</p>
+               </section>
+               <span>$0.00</span>
+               </div>
+               <div class="box2">
+                <section class="sectionalde">
+                <h3>Total</h3>
+                <p>/ person</p>
+                </section>
+                <span>$0.00</span>
+            </div>
+            <button type="button">Reset</button>
+            </section>
+    </main>
+</body>
+</html>
