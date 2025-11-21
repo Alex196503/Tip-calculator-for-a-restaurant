@@ -42,6 +42,7 @@ function resetAll()
     let allInputs=document.querySelectorAll('input');
     allInputs.forEach((input)=>{
         input.style.border='none';
+        input.style.outline='none';
         input.style.color='hsl(185, 41%, 84%)';
     })
     allButtons.forEach((buton)=>{
